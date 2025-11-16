@@ -1,0 +1,11 @@
+{
+  "sqltools.connections": [
+    {
+      "previewLimit": 50,
+      "driver": "SQLite",
+      "name": "challenge",
+      "group": "projChallenge",
+      "database": "bais_sqlite_lab.db"
+    }
+  ]
+}
